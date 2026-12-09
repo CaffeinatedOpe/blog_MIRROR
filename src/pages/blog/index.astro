@@ -18,9 +18,9 @@ const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueO
 	<div class="flex flex-col items-center justify-center text-lg gap-4">
 		{
 			posts.map((post) => (
-				<a href={`/blog/${post.id}`} class="p-4 border flex flex-row">
+				<a href={`/blog/${post.id}`} class="p-4 border flex flex-row items-center">
 					<div class="">
-						<Image src={post.data.thumbnail_dark} class="h-32 w-auto aspect-auto object-cover" alt="blogpost image" />
+						<Image src={post.data.thumbnail_dark} class="h-32 w-auto aspect-auto object-cover" width="1920" height="1080" alt="blogpost image" />
 					</div>
 					<div class="flex flex-col flex-wrap items-center justify-center text-l p-4 flex-3">
 						<div class="text-2xl p-4 text-center">
